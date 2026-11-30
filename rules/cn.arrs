@@ -64,8 +64,6 @@ routing = 1
 2, 123912.com
 2, 123952.com
 2, 123957.com
-2, 123juzi.com
-2, 123juzi.net
 2, 123pan.cn
 2, 123pan.com
 2, 123panpay.com
@@ -1744,6 +1742,9 @@ routing = 1
 2, chatglm.cn
 2, chatqidian.cn
 2, chatqidian.net
+2, chatterfly.cn
+2, chatterfly.tencent.com
+2, chatterflycdn.com
 2, chattext.cn
 2, chatwrite.net
 2, chatxiaoxiang.com
@@ -3260,6 +3261,7 @@ routing = 1
 2, gitdrone.cn
 2, gitee.com
 2, gitee.io
+2, giteeusercontent.com
 2, gitv.cn
 2, gitv.tv
 2, gjgbdszt.cn
@@ -7631,6 +7633,7 @@ routing = 1
 2, woozooo.com
 2, woread.com.cn
 2, workbuddy.cn
+2, workbuddy.host
 2, workercn.cn
 2, worktile.com
 2, worldofship.cn

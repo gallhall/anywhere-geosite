@@ -285,21 +285,21 @@
       "source_categories": [
         "cn"
       ],
-      "rules_generated": 8499,
+      "rules_generated": 8502,
       "full_already_covered": 57,
       "regexp_safely_converted": 0,
       "unsupported_count": 15,
       "unsupported": [
         {
           "file": "alibabacloud",
-          "line": 10,
+          "line": 11,
           "type": "full",
           "value": "account-cn.alibabacloud.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "alibabacloud",
-          "line": 11,
+          "line": 12,
           "type": "full",
           "value": "api.alibabacloud.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -313,7 +313,7 @@
         },
         {
           "file": "alibabacloud",
-          "line": 12,
+          "line": 13,
           "type": "full",
           "value": "cn.alibabacloud.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -348,7 +348,7 @@
         },
         {
           "file": "alibabacloud",
-          "line": 13,
+          "line": 14,
           "type": "full",
           "value": "status.alibabacloud.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -6069,5 +6069,5 @@
       }
     ]
   },
-  "upstream_commit": "a8727b99c31d7868243010ebdafb65fbfb6d19d6"
+  "upstream_commit": "cca061b259b3da310271813086ec11da7b38ef0d"
 }
