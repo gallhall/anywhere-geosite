@@ -285,7 +285,7 @@
       "source_categories": [
         "cn"
       ],
-      "rules_generated": 8502,
+      "rules_generated": 8584,
       "full_already_covered": 57,
       "regexp_safely_converted": 0,
       "unsupported_count": 15,
@@ -306,7 +306,7 @@
         },
         {
           "file": "geolocation-cn",
-          "line": 725,
+          "line": 749,
           "type": "full",
           "value": "api.blipsandchitz.me",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -6069,5 +6069,5 @@
       }
     ]
   },
-  "upstream_commit": "cca061b259b3da310271813086ec11da7b38ef0d"
+  "upstream_commit": "5e6ae993cf0ccdf1db43514d7feae56e75cb1542"
 }
