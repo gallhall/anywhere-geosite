@@ -285,7 +285,7 @@
       "source_categories": [
         "cn"
       ],
-      "rules_generated": 8584,
+      "rules_generated": 8595,
       "full_already_covered": 57,
       "regexp_safely_converted": 0,
       "unsupported_count": 15,
@@ -306,7 +306,7 @@
         },
         {
           "file": "geolocation-cn",
-          "line": 749,
+          "line": 770,
           "type": "full",
           "value": "api.blipsandchitz.me",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -556,14 +556,14 @@
       "unsupported": [
         {
           "file": "mailru-group",
-          "line": 67,
+          "line": 68,
           "type": "full",
           "value": "1l-hit.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 68,
+          "line": 69,
           "type": "full",
           "value": "1l-hit.vkplay.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -591,7 +591,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 69,
+          "line": 70,
           "type": "full",
           "value": "ad4.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -640,7 +640,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 70,
+          "line": 71,
           "type": "full",
           "value": "ads-integration.rustore.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -654,14 +654,14 @@
         },
         {
           "file": "mailru-group",
-          "line": 71,
+          "line": 72,
           "type": "full",
           "value": "ads.dahlmessenger.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 72,
+          "line": 73,
           "type": "full",
           "value": "ads.icq.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -675,7 +675,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 73,
+          "line": 74,
           "type": "full",
           "value": "ads.rustore.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -759,21 +759,21 @@
         },
         {
           "file": "mailru-group",
-          "line": 74,
+          "line": 75,
           "type": "full",
           "value": "adsapp.dahlmessenger.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 76,
+          "line": 77,
           "type": "full",
           "value": "adsapp.stage.telega.info",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 75,
+          "line": 76,
           "type": "full",
           "value": "adsapp.telega.info",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -801,7 +801,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 77,
+          "line": 78,
           "type": "full",
           "value": "adv.rustore.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -871,7 +871,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 78,
+          "line": 79,
           "type": "full",
           "value": "alt-r.my.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -885,7 +885,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 79,
+          "line": 80,
           "type": "full",
           "value": "an.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1053,7 +1053,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 80,
+          "line": 81,
           "type": "full",
           "value": "b2.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1081,7 +1081,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 81,
+          "line": 82,
           "type": "full",
           "value": "bs.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1109,7 +1109,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 82,
+          "line": 83,
           "type": "full",
           "value": "click.rustore.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1277,7 +1277,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 83,
+          "line": 84,
           "type": "full",
           "value": "pixel.rustore.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1305,28 +1305,28 @@
         },
         {
           "file": "mailru-group",
-          "line": 84,
+          "line": 85,
           "type": "full",
           "value": "r0.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 85,
+          "line": 86,
           "type": "full",
           "value": "r0.mradx.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 86,
+          "line": 87,
           "type": "full",
           "value": "r1.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 87,
+          "line": 88,
           "type": "full",
           "value": "reklama.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1340,7 +1340,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 88,
+          "line": 89,
           "type": "full",
           "value": "rs.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1375,21 +1375,21 @@
         },
         {
           "file": "mailru-group",
-          "line": 89,
+          "line": 90,
           "type": "full",
           "value": "sentry-ng.g.smailru.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 91,
+          "line": 92,
           "type": "full",
           "value": "sentry.dev-my.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 92,
+          "line": 93,
           "type": "full",
           "value": "sentry.dev-my.games",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1438,7 +1438,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 93,
+          "line": 94,
           "type": "full",
           "value": "sentry.rustore.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1452,7 +1452,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 94,
+          "line": 95,
           "type": "full",
           "value": "sentry.viqeo.tv",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1473,14 +1473,14 @@
         },
         {
           "file": "mailru-group",
-          "line": 90,
+          "line": 91,
           "type": "full",
           "value": "srch-telemeter10.g.smailru.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 95,
+          "line": 96,
           "type": "full",
           "value": "stacks.vk-portal.net",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1494,28 +1494,28 @@
         },
         {
           "file": "mailru-group",
-          "line": 96,
+          "line": 97,
           "type": "full",
           "value": "stats.dahlmessenger.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 97,
+          "line": 98,
           "type": "full",
           "value": "stats.dev.telega.info",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 98,
+          "line": 99,
           "type": "full",
           "value": "stats.rustore.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "mailru-group",
-          "line": 99,
+          "line": 100,
           "type": "full",
           "value": "stats.telega.info",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1529,7 +1529,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 100,
+          "line": 101,
           "type": "full",
           "value": "t.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1543,7 +1543,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 101,
+          "line": 102,
           "type": "full",
           "value": "top-staging.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1571,7 +1571,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 102,
+          "line": 103,
           "type": "full",
           "value": "whiteline.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1634,7 +1634,7 @@
         },
         {
           "file": "mailru-group",
-          "line": 103,
+          "line": 104,
           "type": "full",
           "value": "xray.mail.ru",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -6069,5 +6069,5 @@
       }
     ]
   },
-  "upstream_commit": "5e6ae993cf0ccdf1db43514d7feae56e75cb1542"
+  "upstream_commit": "f3813aaebe12433cbbe0489cdc0fdec72e677aa7"
 }

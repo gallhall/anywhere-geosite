@@ -1229,6 +1229,7 @@ routing = 1
 2, bjd.com.cn
 2, bjinfobank.com
 2, bjnews.com.cn
+2, bjsubway.com
 2, bjyouth.gov.cn
 2, bjyouth.net
 2, bkapigw.com
@@ -2296,6 +2297,7 @@ routing = 1
 2, ctripteam.com
 2, ctsbw.com
 2, ctsec.com
+2, cttic.cn
 2, ctvpost.com
 2, ctwcdn.cn
 2, ctxcdn.cn
@@ -3233,6 +3235,7 @@ routing = 1
 2, gdctyiptv.cn
 2, gdjdxy.com
 2, gdliontech.com
+2, gdpass.com
 2, gdrc.com
 2, gdt.qq.com
 2, gdtimg.com
@@ -3441,6 +3444,10 @@ routing = 1
 2, gzctyiptv.cn
 2, gzjkoa.com
 2, gzlzfm.com
+2, gzmtr.cc
+2, gzmtr.cn
+2, gzmtr.com
+2, gzmtrticket.com
 2, gztv.com
 2, gzurl.cn
 2, gzwanju.com
@@ -4880,6 +4887,7 @@ routing = 1
 2, lingkou.xyz
 2, linglong.space
 2, linglonglife.com
+2, lingnanpass.com
 2, lingshoujia.com
 2, lingxigames.com
 2, lingxing.com
@@ -6322,6 +6330,7 @@ routing = 1
 2, shenjing.com
 2, shenmayouxi.com
 2, shenzhenair.com
+2, shenzhenmc.com
 2, shenzhentong.com
 2, sheui.com
 2, shfft.com
@@ -6626,6 +6635,7 @@ routing = 1
 2, szhk.com
 2, szjlc.cn
 2, szlcsc.com
+2, szmc.net
 2, sznews.com
 2, szpgm.com
 2, szse.cn
@@ -8203,6 +8213,7 @@ routing = 1
 2, youzu.com
 2, yowhale.com
 2, yoyojie.com
+2, yoyoticket.com
 2, yoyou.com
 2, ypppt.com
 2, yqb.com
