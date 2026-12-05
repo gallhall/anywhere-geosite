@@ -285,7 +285,7 @@
       "source_categories": [
         "cn"
       ],
-      "rules_generated": 8618,
+      "rules_generated": 8615,
       "full_already_covered": 57,
       "regexp_safely_converted": 0,
       "unsupported_count": 15,
@@ -550,7 +550,7 @@
         "category-ads-all"
       ],
       "rules_generated": 750,
-      "full_already_covered": 4,
+      "full_already_covered": 6,
       "regexp_safely_converted": 0,
       "unsupported_count": 156,
       "unsupported": [
@@ -1074,7 +1074,7 @@
         },
         {
           "file": "openai",
-          "line": 24,
+          "line": 26,
           "type": "full",
           "value": "browser-intake-datadoghq.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1249,7 +1249,7 @@
         },
         {
           "file": "openai",
-          "line": 27,
+          "line": 31,
           "type": "full",
           "value": "openai.qualtrics.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -4168,7 +4168,7 @@
   },
   "conflicts": {
     "note": "Diagnostic only: Anywhere uses priority tiers, then suffix specificity; this is NOT Mihomo's ordered first-match semantics.",
-    "identical_count": 459,
+    "identical_count": 456,
     "identical_sample": [
       {
         "type": 2,
@@ -6069,5 +6069,5 @@
       }
     ]
   },
-  "upstream_commit": "dbc72aba07463d0fa61f5767079969983d7cd80f"
+  "upstream_commit": "3b638b55da25c985a89e9e00fe124030dea87eab"
 }
