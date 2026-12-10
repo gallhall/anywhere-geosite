@@ -285,7 +285,7 @@
       "source_categories": [
         "cn"
       ],
-      "rules_generated": 8613,
+      "rules_generated": 8620,
       "full_already_covered": 57,
       "regexp_safely_converted": 0,
       "unsupported_count": 15,
@@ -549,7 +549,7 @@
       "source_categories": [
         "category-ads-all"
       ],
-      "rules_generated": 750,
+      "rules_generated": 756,
       "full_already_covered": 6,
       "regexp_safely_converted": 0,
       "unsupported_count": 156,
@@ -1179,7 +1179,7 @@
         },
         {
           "file": "category-ads",
-          "line": 177,
+          "line": 178,
           "type": "full",
           "value": "logs.ads.vungle.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -4168,7 +4168,7 @@
   },
   "conflicts": {
     "note": "Diagnostic only: Anywhere uses priority tiers, then suffix specificity; this is NOT Mihomo's ordered first-match semantics.",
-    "identical_count": 456,
+    "identical_count": 462,
     "identical_sample": [
       {
         "type": 2,
@@ -4221,6 +4221,22 @@
       {
         "type": 2,
         "value": "acjs.aliyun.com",
+        "sets": [
+          "ads",
+          "cn"
+        ]
+      },
+      {
+        "type": 2,
+        "value": "ad-cdn.qingting.fm",
+        "sets": [
+          "ads",
+          "cn"
+        ]
+      },
+      {
+        "type": 2,
+        "value": "ad-cdn.qtfm.cn",
         "sets": [
           "ads",
           "cn"
@@ -4300,7 +4316,23 @@
       },
       {
         "type": 2,
+        "value": "ad.qingting.fm",
+        "sets": [
+          "ads",
+          "cn"
+        ]
+      },
+      {
+        "type": 2,
         "value": "ad.qq.com",
+        "sets": [
+          "ads",
+          "cn"
+        ]
+      },
+      {
+        "type": 2,
+        "value": "ad.qtfm.cn",
         "sets": [
           "ads",
           "cn"
@@ -4557,6 +4589,22 @@
       {
         "type": 2,
         "value": "adkwai.com",
+        "sets": [
+          "ads",
+          "cn"
+        ]
+      },
+      {
+        "type": 2,
+        "value": "adlaunch.qingting.fm",
+        "sets": [
+          "ads",
+          "cn"
+        ]
+      },
+      {
+        "type": 2,
+        "value": "adlaunch.qtfm.cn",
         "sets": [
           "ads",
           "cn"
@@ -4921,57 +4969,9 @@
           "ads",
           "cn"
         ]
-      },
-      {
-        "type": 2,
-        "value": "adtrack.quark.cn",
-        "sets": [
-          "ads",
-          "cn"
-        ]
-      },
-      {
-        "type": 2,
-        "value": "adtrafficquality.google",
-        "sets": [
-          "ads",
-          "force-proxy"
-        ]
-      },
-      {
-        "type": 2,
-        "value": "adukwai.com",
-        "sets": [
-          "ads",
-          "cn"
-        ]
-      },
-      {
-        "type": 2,
-        "value": "adv-sv-show.focus.cn",
-        "sets": [
-          "ads",
-          "cn"
-        ]
-      },
-      {
-        "type": 2,
-        "value": "adv-sv-stat.focus.cn",
-        "sets": [
-          "ads",
-          "cn"
-        ]
-      },
-      {
-        "type": 2,
-        "value": "adv.app.qq.com",
-        "sets": [
-          "ads",
-          "cn"
-        ]
       }
     ],
-    "suffix_overlap_count": 524,
+    "suffix_overlap_count": 530,
     "suffix_overlap_sample": [
       {
         "more_specific": "a.alimama.cn",
@@ -5034,6 +5034,28 @@
           "cn"
         ],
         "less_specific": "aliyun.com",
+        "other_sets": [
+          "cn"
+        ]
+      },
+      {
+        "more_specific": "ad-cdn.qingting.fm",
+        "sets": [
+          "ads",
+          "cn"
+        ],
+        "less_specific": "qingting.fm",
+        "other_sets": [
+          "cn"
+        ]
+      },
+      {
+        "more_specific": "ad-cdn.qtfm.cn",
+        "sets": [
+          "ads",
+          "cn"
+        ],
+        "less_specific": "qtfm.cn",
         "other_sets": [
           "cn"
         ]
@@ -5158,12 +5180,34 @@
         ]
       },
       {
+        "more_specific": "ad.qingting.fm",
+        "sets": [
+          "ads",
+          "cn"
+        ],
+        "less_specific": "qingting.fm",
+        "other_sets": [
+          "cn"
+        ]
+      },
+      {
         "more_specific": "ad.qq.com",
         "sets": [
           "ads",
           "cn"
         ],
         "less_specific": "qq.com",
+        "other_sets": [
+          "cn"
+        ]
+      },
+      {
+        "more_specific": "ad.qtfm.cn",
+        "sets": [
+          "ads",
+          "cn"
+        ],
+        "less_specific": "qtfm.cn",
         "other_sets": [
           "cn"
         ]
@@ -5470,6 +5514,28 @@
           "cn"
         ],
         "less_specific": "weibo.com",
+        "other_sets": [
+          "cn"
+        ]
+      },
+      {
+        "more_specific": "adlaunch.qingting.fm",
+        "sets": [
+          "ads",
+          "cn"
+        ],
+        "less_specific": "qingting.fm",
+        "other_sets": [
+          "cn"
+        ]
+      },
+      {
+        "more_specific": "adlaunch.qtfm.cn",
+        "sets": [
+          "ads",
+          "cn"
+        ],
+        "less_specific": "qtfm.cn",
         "other_sets": [
           "cn"
         ]
@@ -6001,73 +6067,8 @@
         "other_sets": [
           "cn"
         ]
-      },
-      {
-        "more_specific": "adview.cn",
-        "sets": [
-          "ads"
-        ],
-        "less_specific": "cn",
-        "other_sets": [
-          "cn"
-        ]
-      },
-      {
-        "more_specific": "adx.36kr.com",
-        "sets": [
-          "ads",
-          "cn"
-        ],
-        "less_specific": "36kr.com",
-        "other_sets": [
-          "cn"
-        ]
-      },
-      {
-        "more_specific": "adx.xiaodutv.com",
-        "sets": [
-          "ads",
-          "cn"
-        ],
-        "less_specific": "xiaodutv.com",
-        "other_sets": [
-          "cn"
-        ]
-      },
-      {
-        "more_specific": "afd.baidu.com",
-        "sets": [
-          "ads",
-          "cn"
-        ],
-        "less_specific": "baidu.com",
-        "other_sets": [
-          "cn"
-        ]
-      },
-      {
-        "more_specific": "afdconf.baidu.com",
-        "sets": [
-          "ads",
-          "cn"
-        ],
-        "less_specific": "baidu.com",
-        "other_sets": [
-          "cn"
-        ]
-      },
-      {
-        "more_specific": "afp.iqiyi.com",
-        "sets": [
-          "ads",
-          "cn"
-        ],
-        "less_specific": "iqiyi.com",
-        "other_sets": [
-          "cn"
-        ]
       }
     ]
   },
-  "upstream_commit": "117f1c1d51b2cabce0a7e9bb6ce4e4861e222550"
+  "upstream_commit": "af726614e140010acaafbc8f2c26899ba048de1e"
 }

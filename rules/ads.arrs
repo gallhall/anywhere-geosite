@@ -16,6 +16,8 @@ routing = 2
 2, aaid.umeng.com
 2, aaxads.com
 2, acjs.aliyun.com
+2, ad-cdn.qingting.fm
+2, ad-cdn.qtfm.cn
 2, ad-delivery.net
 2, ad-srv.net
 2, ad.12306.cn
@@ -31,7 +33,9 @@ routing = 2
 2, ad.mail.ru
 2, ad.mi.com
 2, ad.mobile.youku.com
+2, ad.qingting.fm
 2, ad.qq.com
+2, ad.qtfm.cn
 2, ad.qun.qq.com
 2, ad.sina.com.cn
 2, ad.tencentmusic.com
@@ -78,6 +82,8 @@ routing = 2
 2, adjust.net.in
 2, adjust.world
 2, adkwai.com
+2, adlaunch.qingting.fm
+2, adlaunch.qtfm.cn
 2, admetrica.ru
 2, admob-cn.com
 2, admob.com

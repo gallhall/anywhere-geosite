@@ -537,6 +537,8 @@ routing = 1
 2, activitybyte.com
 2, acwifi.net
 2, acwing.com
+2, ad-cdn.qingting.fm
+2, ad-cdn.qtfm.cn
 2, ad.api.3g.youku.com
 2, ad.api.mobile.youku.com
 2, ad.api.moji.com
@@ -546,7 +548,9 @@ routing = 1
 2, ad.m.iqiyi.com
 2, ad.mi.com
 2, ad.mobile.youku.com
+2, ad.qingting.fm
 2, ad.qq.com
+2, ad.qtfm.cn
 2, ad.qun.qq.com
 2, ad.sina.com.cn
 2, ad.tencentmusic.com
@@ -578,6 +582,8 @@ routing = 1
 2, adimg.mobile.sina.cn
 2, adimg.uve.weibo.com
 2, adkwai.com
+2, adlaunch.qingting.fm
+2, adlaunch.qtfm.cn
 2, admin5.com
 2, admincdn.com
 2, admob.xiaomi.com
@@ -5991,6 +5997,7 @@ routing = 1
 2, qingstor.com
 2, qingting.fm
 2, qingtingai.net
+2, qingtingfm.com
 2, qingtingtrip.com
 2, qingzhouip.com
 2, qiniu.com
