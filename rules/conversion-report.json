@@ -8,8 +8,8 @@
         "microsoft",
         "oracle"
       ],
-      "rules_generated": 1548,
-      "full_already_covered": 325,
+      "rules_generated": 1549,
+      "full_already_covered": 331,
       "regexp_safely_converted": 0,
       "unsupported_count": 38,
       "unsupported": [
@@ -6070,5 +6070,5 @@
       }
     ]
   },
-  "upstream_commit": "af726614e140010acaafbc8f2c26899ba048de1e"
+  "upstream_commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c"
 }
