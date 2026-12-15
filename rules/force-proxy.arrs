@@ -389,6 +389,7 @@ routing = 0
 2, doubleclick-cn.net
 2, doubleclick.cn
 2, doubleclick.com
+2, doubleclick.ne.jp
 2, doubleclick.net
 2, download.windowsupdate.com
 2, dynamics.cn
@@ -1382,6 +1383,7 @@ routing = 0
 2, yammer.com
 2, youtu.be
 2, youtube
+2, youtube-3rd-party.com
 2, youtube-nocookie.com
 2, youtube-ui.l.google.com
 2, youtube.ae

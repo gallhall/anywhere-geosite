@@ -391,6 +391,7 @@ routing = 0
 2, doubleclick-cn.net
 2, doubleclick.cn
 2, doubleclick.com
+2, doubleclick.ne.jp
 2, doubleclick.net
 2, download.windowsupdate.com
 2, dynamics.cn
@@ -1384,6 +1385,7 @@ routing = 0
 2, yammer.com
 2, youtu.be
 2, youtube
+2, youtube-3rd-party.com
 2, youtube-nocookie.com
 2, youtube-ui.l.google.com
 2, youtube.ae
@@ -1992,7 +1994,6 @@ routing = 1
 2, 8m2.net
 2, 8n82b.cn
 2, 8uri.cn
-2, 900.la
 2, 900cha.com
 2, 91.com
 2, 917.com
@@ -6203,7 +6204,6 @@ routing = 1
 2, kuailepipixia.com
 2, kuaishou.cn
 2, kuaishou.com
-2, kuaishou.httpdns.pro
 2, kuaishouapps.com
 2, kuaishoupay.com
 2, kuaishouzt.com
@@ -10325,7 +10325,6 @@ routing = 2
 2, 1rx.io
 2, 2mdn-cn.net
 2, 2mdn.net
-2, 51.la
 2, 51y5.net
 2, 7box.vip
 2, a.adtng.com
@@ -10620,7 +10619,6 @@ routing = 2
 2, cxhub.ru
 2, da.hunantv.com
 2, da.mgtv.com
-2, data.flurry.com
 2, data.mistat.india.xiaomi.com
 2, data.mistat.intl.xiaomi.com
 2, data.mistat.rus.xiaomi.com
@@ -10633,6 +10631,7 @@ routing = 2
 2, doubleclick-cn.net
 2, doubleclick.cn
 2, doubleclick.com
+2, doubleclick.ne.jp
 2, doubleclick.net
 2, drmcmm.baidu.com
 2, dt.dbankcloud.ru
