@@ -285,7 +285,7 @@
       "source_categories": [
         "cn"
       ],
-      "rules_generated": 8618,
+      "rules_generated": 8621,
       "full_already_covered": 57,
       "regexp_safely_converted": 0,
       "unsupported_count": 15,
@@ -1074,7 +1074,7 @@
         },
         {
           "file": "openai",
-          "line": 26,
+          "line": 27,
           "type": "full",
           "value": "browser-intake-datadoghq.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1249,7 +1249,7 @@
         },
         {
           "file": "openai",
-          "line": 31,
+          "line": 32,
           "type": "full",
           "value": "openai.qualtrics.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -6070,5 +6070,5 @@
       }
     ]
   },
-  "upstream_commit": "ed62611d7bee44136a630e233c29e4cd07cf155c"
+  "upstream_commit": "345470dac5b0f053cfa7733a93a8fc5858baed67"
 }
