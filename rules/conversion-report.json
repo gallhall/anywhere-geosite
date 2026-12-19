@@ -285,7 +285,7 @@
       "source_categories": [
         "cn"
       ],
-      "rules_generated": 8621,
+      "rules_generated": 8623,
       "full_already_covered": 57,
       "regexp_safely_converted": 0,
       "unsupported_count": 15,
@@ -6070,5 +6070,5 @@
       }
     ]
   },
-  "upstream_commit": "a66d7331c93a0268eb9517b57ca288d1e05f9722"
+  "upstream_commit": "eed93f0164d3309ec4e987dbac484223820e1b14"
 }
