@@ -8,8 +8,8 @@
         "microsoft",
         "oracle"
       ],
-      "rules_generated": 1552,
-      "full_already_covered": 331,
+      "rules_generated": 1546,
+      "full_already_covered": 340,
       "regexp_safely_converted": 0,
       "unsupported_count": 38,
       "unsupported": [
@@ -285,7 +285,7 @@
       "source_categories": [
         "cn"
       ],
-      "rules_generated": 8630,
+      "rules_generated": 8632,
       "full_already_covered": 57,
       "regexp_safely_converted": 0,
       "unsupported_count": 15,
@@ -6070,5 +6070,5 @@
       }
     ]
   },
-  "upstream_commit": "2bf8665122405d576138a21d3c7d98858850b3ef"
+  "upstream_commit": "2c22408bf551d648cad456c14499ca7a508e8952"
 }

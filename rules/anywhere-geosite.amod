@@ -40,10 +40,9 @@ routing = 0
 2, adwords.com
 2, adwordsexpress.com
 2, aggresmart.com
+2, ai.dev
+2, ai.google.dev
 2, ai.studio
-2, aicode.googleapis.com
-2, aida.googleapis.com
-2, aisandbox-pa.googleapis.com
 2, aistudio.google.com
 2, aka.ms
 2, analytics-alv.google.com
@@ -445,13 +444,11 @@ routing = 0
 2, gears5.com
 2, gearspop.com
 2, gearstactics.com
-2, geller-pa.googleapis.com
 2, gemini.google
 2, gemini.google.com
 2, gemini.gstatic.com
 2, gemma.ai
 2, generativeai.google
-2, generativelanguage.googleapis.com
 2, gerritcodereview.com
 2, get.app
 2, get.dev
@@ -841,7 +838,6 @@ routing = 0
 2, l-msedge.net
 2, labs.google
 2, labs.google.com
-2, labstailwind.pa.googleapis.com
 2, lanternal.com
 2, latampartneruniversity.com
 2, like.com
@@ -1168,7 +1164,6 @@ routing = 0
 2, powerbi.com
 2, powershellgallery.com
 2, privacysandbox.com
-2, proactivebackend-pa.googleapis.com
 2, projectara.com
 2, projectbaseline.com
 2, projectmurphy.net
@@ -1188,7 +1183,6 @@ routing = 0
 2, repo.new
 2, revolv.com
 2, ridepenguin.com
-2, robinfrontend-pa.googleapis.com
 2, run.app
 2, s-dc-msedge.net
 2, s-microsoft.com
@@ -4814,6 +4808,7 @@ routing = 1
 2, geektool.top
 2, geely.com
 2, geetest.com
+2, geevisit.com
 2, gefund.com.cn
 2, gei6.com
 2, geilicdn.com
@@ -4949,6 +4944,7 @@ routing = 1
 2, gsadds.com
 2, gsctyiptv.cn
 2, gseen.com
+2, gsensebot.com
 2, gsgh.cn
 2, gsjtyiptv.cn
 2, gslbdns.com
