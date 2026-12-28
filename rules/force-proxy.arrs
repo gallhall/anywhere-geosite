@@ -1224,6 +1224,7 @@ routing = 0
 2, start.com
 2, stcroixmosquito.com
 2, stcroixmosquitoproject.com
+2, stitch.google.com
 2, stitch.withgoogle.com
 2, storage.live.com
 2, studywatchbyverily.com
@@ -1313,7 +1314,6 @@ routing = 0
 2, what-fan.net
 2, whatbrowser.org
 2, whats.new
-2, wide-youtube.l.google.com
 2, widevine.com
 2, windows
 2, windows-int.net
@@ -1379,7 +1379,6 @@ routing = 0
 2, youtube
 2, youtube-3rd-party.com
 2, youtube-nocookie.com
-2, youtube-ui.l.google.com
 2, youtube.ae
 2, youtube.al
 2, youtube.am
@@ -1403,11 +1402,16 @@ routing = 0
 2, youtube.co.id
 2, youtube.co.il
 2, youtube.co.in
+2, youtube.co.it
 2, youtube.co.jp
 2, youtube.co.ke
 2, youtube.co.kr
 2, youtube.co.ma
+2, youtube.co.me
+2, youtube.co.ni
+2, youtube.co.nl
 2, youtube.co.nz
+2, youtube.co.rs
 2, youtube.co.th
 2, youtube.co.tz
 2, youtube.co.ug
@@ -1425,6 +1429,7 @@ routing = 0
 2, youtube.com.br
 2, youtube.com.by
 2, youtube.com.co
+2, youtube.com.cy
 2, youtube.com.do
 2, youtube.com.ec
 2, youtube.com.ee
@@ -1438,6 +1443,7 @@ routing = 0
 2, youtube.com.hr
 2, youtube.com.jm
 2, youtube.com.jo
+2, youtube.com.kh
 2, youtube.com.kw
 2, youtube.com.lb
 2, youtube.com.lv
@@ -1470,17 +1476,19 @@ routing = 0
 2, youtube.cz
 2, youtube.de
 2, youtube.dk
+2, youtube.ec
 2, youtube.ee
 2, youtube.es
 2, youtube.fi
 2, youtube.fr
 2, youtube.ge
-2, youtube.googleapis.com
 2, youtube.gr
 2, youtube.gt
 2, youtube.hk
+2, youtube.hn
 2, youtube.hr
 2, youtube.hu
+2, youtube.id
 2, youtube.ie
 2, youtube.in
 2, youtube.iq
@@ -1491,6 +1499,7 @@ routing = 0
 2, youtube.kr
 2, youtube.kz
 2, youtube.la
+2, youtube.li
 2, youtube.lk
 2, youtube.lt
 2, youtube.lu
@@ -1532,8 +1541,8 @@ routing = 0
 2, youtube.ug
 2, youtube.uy
 2, youtube.vn
+2, youtubebrandcast.com
 2, youtubeeducation.com
-2, youtubeembeddedplayer.googleapis.com
 2, youtubefanfest.com
 2, youtubegaming.com
 2, youtubego.co.id
@@ -1542,9 +1551,10 @@ routing = 0
 2, youtubego.com.br
 2, youtubego.id
 2, youtubego.in
-2, youtubei.googleapis.com
 2, youtubekids.com
 2, youtubemobilesupport.com
+2, youtubemusic.com
+2, youtubetv.com
 2, yt.be
 2, ytimg.com
 2, zukunftswerkstatt.de
