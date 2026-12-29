@@ -66,6 +66,7 @@ routing = 0
 2, appbridge.io
 2, appbridge.it
 2, appcenter.ms
+2, applicationinsights.azure.com
 2, applicationinsights.io
 2, applicationinsights.net
 2, appserviceenvironment.cn
@@ -145,6 +146,7 @@ routing = 0
 2, azurecosmosdb.net
 2, azurecr-test.cn
 2, azurecr.cn
+2, azurecr.io
 2, azuredatabricks.net
 2, azuredevopslaunch.com
 2, azuredigitaltwin.com
@@ -511,6 +513,7 @@ routing = 0
 2, google-syndication.com
 2, google.ad
 2, google.ae
+2, google.ai
 2, google.al
 2, google.am
 2, google.as
@@ -807,9 +810,9 @@ routing = 0
 2, igoogle.com
 2, imaginecup.pl
 2, impermium.com
-2, in.applicationinsights.azure.com
 2, ingads.com
 2, insiderdevtour.com
+2, int-azure-api.net
 2, internetexplorer.co
 2, internetexplorer.com
 2, intunewiki.com
@@ -1317,6 +1320,7 @@ routing = 0
 2, widevine.com
 2, windows
 2, windows-int.net
+2, windows-ppe.net
 2, windows.com
 2, windows.net
 2, windows.nl

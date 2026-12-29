@@ -8,10 +8,10 @@
         "microsoft",
         "oracle"
       ],
-      "rules_generated": 1556,
-      "full_already_covered": 347,
+      "rules_generated": 1560,
+      "full_already_covered": 325,
       "regexp_safely_converted": 0,
-      "unsupported_count": 38,
+      "unsupported_count": 39,
       "unsupported": [
         {
           "file": "google",
@@ -22,7 +22,7 @@
         },
         {
           "file": "microsoft",
-          "line": 310,
+          "line": 311,
           "type": "full",
           "value": "aurora-customization-usw2.lithium.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -148,28 +148,28 @@
         },
         {
           "file": "microsoft",
-          "line": 311,
+          "line": 312,
           "type": "full",
           "value": "img-prod-cms-rt-microsoft-com.akamaized.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "microsoft",
-          "line": 312,
+          "line": 313,
           "type": "full",
           "value": "img-s-msn-com.akamaized.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "microsoft",
-          "line": 313,
+          "line": 314,
           "type": "full",
           "value": "mwf-service.akamaized.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "microsoft",
-          "line": 314,
+          "line": 315,
           "type": "full",
           "value": "officecdn-microsoft-com.akamaized.net",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -211,21 +211,21 @@
         },
         {
           "file": "microsoft",
-          "line": 315,
+          "line": 316,
           "type": "full",
           "value": "statics-marketingsites-eas-ms-com.akamaized.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "microsoft",
-          "line": 316,
+          "line": 317,
           "type": "full",
           "value": "statics-marketingsites-eus-ms-com.akamaized.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "microsoft",
-          "line": 317,
+          "line": 318,
           "type": "full",
           "value": "statics-marketingsites-wcus-ms-com.akamaized.net",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -266,6 +266,13 @@
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
+          "file": "github",
+          "line": 43,
+          "type": "regexp",
+          "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
+          "reason": "not provably equivalent to suffix"
+        },
+        {
           "file": "google-play",
           "line": 14,
           "type": "regexp",
@@ -285,7 +292,7 @@
       "source_categories": [
         "cn"
       ],
-      "rules_generated": 8632,
+      "rules_generated": 8663,
       "full_already_covered": 57,
       "regexp_safely_converted": 0,
       "unsupported_count": 15,
@@ -306,7 +313,7 @@
         },
         {
           "file": "geolocation-cn",
-          "line": 809,
+          "line": 813,
           "type": "full",
           "value": "api.blipsandchitz.me",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -549,10 +556,10 @@
       "source_categories": [
         "category-ads-all"
       ],
-      "rules_generated": 755,
-      "full_already_covered": 6,
+      "rules_generated": 741,
+      "full_already_covered": 0,
       "regexp_safely_converted": 0,
-      "unsupported_count": 156,
+      "unsupported_count": 164,
       "unsupported": [
         {
           "file": "mailru-group",
@@ -622,6 +629,13 @@
           "line": 147,
           "type": "full",
           "value": "adfstat.yandex.ru",
+          "reason": "exact-only unsupported; suffix would overmatch"
+        },
+        {
+          "file": "twitter",
+          "line": 27,
+          "type": "full",
+          "value": "ads-api.twitter.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
@@ -1115,6 +1129,13 @@
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
+          "file": "disney",
+          "line": 154,
+          "type": "full",
+          "value": "disney.my.sentry.io",
+          "reason": "exact-only unsupported; suffix would overmatch"
+        },
+        {
           "file": "sber",
           "line": 8,
           "type": "full",
@@ -1179,7 +1200,7 @@
         },
         {
           "file": "category-ads",
-          "line": 176,
+          "line": 172,
           "type": "full",
           "value": "logs.ads.vungle.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -1245,6 +1266,48 @@
           "line": 57,
           "type": "full",
           "value": "new-adv.ozon.ru",
+          "reason": "exact-only unsupported; suffix would overmatch"
+        },
+        {
+          "file": "openai",
+          "line": 28,
+          "type": "full",
+          "value": "o207216.ingest.sentry.io",
+          "reason": "exact-only unsupported; suffix would overmatch"
+        },
+        {
+          "file": "openai",
+          "line": 29,
+          "type": "full",
+          "value": "o207216.ingest.us.sentry.io",
+          "reason": "exact-only unsupported; suffix would overmatch"
+        },
+        {
+          "file": "twitter",
+          "line": 28,
+          "type": "full",
+          "value": "o30969.ingest.us.sentry.io",
+          "reason": "exact-only unsupported; suffix would overmatch"
+        },
+        {
+          "file": "openai",
+          "line": 30,
+          "type": "full",
+          "value": "o33249.ingest.sentry.io",
+          "reason": "exact-only unsupported; suffix would overmatch"
+        },
+        {
+          "file": "openai",
+          "line": 31,
+          "type": "full",
+          "value": "o33249.ingest.us.sentry.io",
+          "reason": "exact-only unsupported; suffix would overmatch"
+        },
+        {
+          "file": "pikpak",
+          "line": 9,
+          "type": "full",
+          "value": "o4504926511693824.ingest.sentry.io",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
@@ -4168,7 +4231,7 @@
   },
   "conflicts": {
     "note": "Diagnostic only: Anywhere uses priority tiers, then suffix specificity; this is NOT Mihomo's ordered first-match semantics.",
-    "identical_count": 463,
+    "identical_count": 457,
     "identical_sample": [
       {
         "type": 2,
@@ -4971,7 +5034,7 @@
         ]
       }
     ],
-    "suffix_overlap_count": 530,
+    "suffix_overlap_count": 527,
     "suffix_overlap_sample": [
       {
         "more_specific": "a.alimama.cn",
@@ -6070,5 +6133,5 @@
       }
     ]
   },
-  "upstream_commit": "a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6"
+  "upstream_commit": "4cd51a28285acfbbc095d6e1d92dd625b9e365f0"
 }
