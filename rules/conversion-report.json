@@ -8,14 +8,14 @@
         "microsoft",
         "oracle"
       ],
-      "rules_generated": 1560,
+      "rules_generated": 1562,
       "full_already_covered": 325,
       "regexp_safely_converted": 0,
       "unsupported_count": 39,
       "unsupported": [
         {
           "file": "google",
-          "line": 616,
+          "line": 618,
           "type": "full",
           "value": "apps5.oingo.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -29,21 +29,21 @@
         },
         {
           "file": "google",
-          "line": 617,
+          "line": 619,
           "type": "full",
           "value": "avail.googleflights.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 627,
+          "line": 629,
           "type": "full",
           "value": "clickserve.cc-dt.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 634,
+          "line": 636,
           "type": "full",
           "value": "dartsearch-cn.net",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -99,49 +99,49 @@
         },
         {
           "file": "google",
-          "line": 650,
+          "line": 652,
           "type": "full",
           "value": "gongyichuangyi.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 535,
+          "line": 536,
           "type": "full",
           "value": "google-ohttp-relay-safebrowsing.fastly-edge.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 656,
+          "line": 658,
           "type": "full",
           "value": "googleapis-cn.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 657,
+          "line": 659,
           "type": "full",
           "value": "googleapps-cn.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 658,
+          "line": 660,
           "type": "full",
           "value": "googleflights-cn.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 670,
+          "line": 672,
           "type": "full",
           "value": "gstatic-cn.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 672,
+          "line": 674,
           "type": "full",
           "value": "gtm.oasisfeng.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -176,28 +176,28 @@
         },
         {
           "file": "google",
-          "line": 679,
+          "line": 681,
           "type": "full",
           "value": "qiao-cn.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 680,
+          "line": 682,
           "type": "full",
           "value": "qpx.googleflights.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 600,
+          "line": 602,
           "type": "full",
           "value": "recaptcha-cn.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 601,
+          "line": 603,
           "type": "full",
           "value": "recaptcha.net",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -239,28 +239,28 @@
         },
         {
           "file": "google",
-          "line": 705,
+          "line": 707,
           "type": "full",
           "value": "www.destinationurl.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 707,
+          "line": 709,
           "type": "full",
           "value": "www.pxcc.com",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 602,
+          "line": 604,
           "type": "full",
           "value": "www.recaptcha-cn.net",
           "reason": "exact-only unsupported; suffix would overmatch"
         },
         {
           "file": "google",
-          "line": 603,
+          "line": 605,
           "type": "full",
           "value": "www.recaptcha.net",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -292,7 +292,7 @@
       "source_categories": [
         "cn"
       ],
-      "rules_generated": 8663,
+      "rules_generated": 8815,
       "full_already_covered": 57,
       "regexp_safely_converted": 0,
       "unsupported_count": 15,
@@ -313,7 +313,7 @@
         },
         {
           "file": "geolocation-cn",
-          "line": 813,
+          "line": 838,
           "type": "full",
           "value": "api.blipsandchitz.me",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -327,7 +327,7 @@
         },
         {
           "file": "category-media-cn",
-          "line": 153,
+          "line": 172,
           "type": "full",
           "value": "ctdsb.clouddiffuse.xyz",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -556,7 +556,7 @@
       "source_categories": [
         "category-ads-all"
       ],
-      "rules_generated": 741,
+      "rules_generated": 742,
       "full_already_covered": 0,
       "regexp_safely_converted": 0,
       "unsupported_count": 164,
@@ -920,7 +920,7 @@
         },
         {
           "file": "google",
-          "line": 591,
+          "line": 593,
           "type": "full",
           "value": "analytics.google.com",
           "reason": "exact-only unsupported; suffix would overmatch"
@@ -4231,7 +4231,7 @@
   },
   "conflicts": {
     "note": "Diagnostic only: Anywhere uses priority tiers, then suffix specificity; this is NOT Mihomo's ordered first-match semantics.",
-    "identical_count": 457,
+    "identical_count": 458,
     "identical_sample": [
       {
         "type": 2,
@@ -4859,6 +4859,14 @@
       },
       {
         "type": 2,
+        "value": "adsbygoogle.com",
+        "sets": [
+          "ads",
+          "force-proxy"
+        ]
+      },
+      {
+        "type": 2,
         "value": "adscdn.baidu.com",
         "sets": [
           "ads",
@@ -5020,14 +5028,6 @@
       {
         "type": 2,
         "value": "adsview.qq.com",
-        "sets": [
-          "ads",
-          "cn"
-        ]
-      },
-      {
-        "type": 2,
-        "value": "adsview2.qq.com",
         "sets": [
           "ads",
           "cn"
@@ -6133,5 +6133,5 @@
       }
     ]
   },
-  "upstream_commit": "365e53a8a2b1785bcd0f283f313d48f47a323276"
+  "upstream_commit": "a54b319844636541ebe75d7b0d35cf390cd631a6"
 }
